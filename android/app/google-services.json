@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "703342939636",
+    "project_id": "rytzucrm-2de19",
+    "storage_bucket": "rytzucrm-2de19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703342939636:android:fe9ed936040b7848177da1",
+        "android_client_info": {
+          "package_name": "com.example.rytzu_crm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtUJ6XkSXlTjG3ljU7CeZaryhGgssuhbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
